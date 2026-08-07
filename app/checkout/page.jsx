@@ -38,16 +38,47 @@ export default function CheckoutPage() {
     e.preventDefault()
     setLoading(true)
     
-    // Simulate order processing
-    await new Promise(resolve => setTimeout(resolve, 2000))
-    
-    // Clear cart
-    localStorage.removeItem('cart')
-    window.dispatchEvent(new Event('cart-updated'))
-    
-    // Show success
-    setStep(3)
-    setLoading(false)
+    try {
+      // Save order to API
+      const orderData = {
+        customer: {
+          name: formData.name,
+          email: formData.email,
+          phone: formData.phone,
+          address: formData.address,
+          city: formData.city,
+        },
+        items: cart.map(item => ({
+          productId: item._id,
+          name: item.name,
+          price: item.price,
+          quantity: item.quantity,
+          image: item.image,
+        })),
+        paymentMethod: formData.paymentMethod,
+        subtotal,
+        shipping,
+        total,
+      }
+
+      await fetch('/api/orders', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(orderData),
+      })
+      
+      // Clear cart
+      localStorage.removeItem('cart')
+      window.dispatchEvent(new Event('cart-updated'))
+      
+      // Show success
+      setStep(3)
+    } catch (error) {
+      console.error('Erreur création commande:', error)
+      alert('Erreur lors de la création de la commande. Veuillez réessayer.')
+    } finally {
+      setLoading(false)
+    }
   }
 
   if (!mounted) {

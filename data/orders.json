@@ -1,0 +1,28 @@
+[
+  {
+    "_id": "1786137103783",
+    "customer": {
+      "name": "Gorgui Fall",
+      "email": "gorguipresi@gmail.com",
+      "phone": "+221762145037",
+      "address": "senegal",
+      "city": "Dakar"
+    },
+    "items": [
+      {
+        "productId": "1",
+        "name": "iPhone 15 Pro Max",
+        "price": 1250000,
+        "quantity": 1,
+        "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=400&h=400&fit=crop"
+      }
+    ],
+    "paymentMethod": "wave",
+    "subtotal": 1250000,
+    "shipping": 0,
+    "total": 1250000,
+    "status": "shipped",
+    "createdAt": "2026-08-07T21:11:43.783Z",
+    "updatedAt": "2026-08-07T21:12:09.980Z"
+  }
+]

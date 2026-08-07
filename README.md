@@ -55,6 +55,59 @@ Un panneau d'administration simple est disponible pour gérer les produits.
 - Ajoutez une vraie authentification (NextAuth.js, Clerk, etc.)
 - Protégez les API routes avec des tokens JWT
 
+## 📊 Import Excel en Masse
+
+Pour ajouter plusieurs produits rapidement:
+
+1. Cliquez sur **"Template Excel"** dans l'admin pour télécharger un template
+2. Remplissez le fichier Excel avec vos produits
+3. Cliquez sur **"Import Excel"** pour uploader le fichier
+
+**Champs supportés (en français ou anglais):**
+- Nom du produit / name
+- Catégorie / category
+- Prix (FCFA) / price
+- Ancien prix / oldPrice
+- URL image / image
+- Description / description
+- Stock / stock
+- Mis en avant / isFeatured (oui/non)
+- Note / rating
+- Nombre avis / ratingCount
+- Ventes / salesCount
+
+## 📦 Gestion des Commandes
+
+Le système de commandes est maintenant complet:
+
+### Pour les clients
+- Panier avec localStorage
+- Formulaire de commande complet
+- Confirmation de commande
+- Paiement à la livraison accepté
+
+### Pour l'admin
+- Liste de toutes les commandes
+- Changement de statut (En attente, Confirmée, Expédiée, Livrée, Annulée)
+- Détails complets de chaque commande
+- Sauvegarde automatique dans `data/orders.json`
+
+## 🔍 SEO Maintenu
+
+Le SEO est préservé et optimisé:
+
+- ✅ **Sitemap automatique** - Généré dynamiquement pour tous les produits et catégories
+- ✅ **Robots.txt** - Bloque l'accès à /api/ et /admin/ pour la sécurité
+- ✅ **Metadata** - Titres, descriptions, keywords optimisés
+- ✅ **OpenGraph** - Partage social optimisé
+- ✅ **Schema.org** - Données structurées pour Google
+- ✅ **Google Search Console** - Compatible (sitemap à https://tekalis.com/sitemap.xml)
+
+**Note:** Changez l'URL de base dans:
+- `app/layout.jsx` (metadataBase)
+- `app/sitemap.js` (baseUrl)
+- `app/robots.js` (sitemap URL)
+
 ## �🚀 Déploiement (SIMPLIFIÉ)
 
 ### Option 1: Vercel (Recommandé - Gratuit)
