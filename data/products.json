@@ -1,170 +1,852 @@
 [
   {
-    "_id": "1",
-    "name": "iPhone 15 Pro Max",
-    "slug": "iphone-15-pro-max",
-    "price": 1250000,
-    "oldPrice": 1350000,
-    "category": "smartphones",
-    "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=400&h=400&fit=crop",
-    "description": "Le smartphone le plus puissant d'Apple avec puce A17 Pro, titane et système caméra révolutionnaire.",
-    "stock": 15,
-    "isFeatured": true,
-    "rating": { "average": 4.8, "count": 124 },
-    "salesCount": 45
-  },
-  {
-    "_id": "2",
-    "name": "MacBook Pro 14\" M3",
-    "slug": "macbook-pro-14-m3",
-    "price": 2100000,
-    "oldPrice": 2300000,
-    "category": "laptops",
-    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400&h=400&fit=crop",
-    "description": "Performance exceptionnelle avec puce M3, écran Liquid Retina XDR et autonomie jusqu'à 22h.",
-    "stock": 8,
-    "isFeatured": true,
-    "rating": { "average": 4.9, "count": 89 },
-    "salesCount": 32
-  },
-  {
-    "_id": "3",
-    "name": "Samsung Galaxy S24 Ultra",
-    "slug": "samsung-galaxy-s24-ultra",
-    "price": 980000,
-    "oldPrice": 1100000,
-    "category": "smartphones",
-    "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=400&h=400&fit=crop",
-    "description": "Le flagship Android avec IA intégrée, S Pen et caméra 200MP.",
-    "stock": 20,
-    "isFeatured": true,
-    "rating": { "average": 4.7, "count": 156 },
-    "salesCount": 67
-  },
-  {
-    "_id": "4",
-    "name": "PlayStation 5",
-    "slug": "playstation-5",
-    "price": 550000,
-    "oldPrice": 600000,
-    "category": "gaming",
-    "image": "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?w=400&h=400&fit=crop",
-    "description": "Console de nouvelle génération avec graphismes 4K, SSD ultra-rapide et manette DualSense.",
-    "stock": 12,
-    "isFeatured": true,
-    "rating": { "average": 4.9, "count": 234 },
-    "salesCount": 89
-  },
-  {
-    "_id": "5",
-    "name": "Samsung 65\" QLED 4K",
-    "slug": "samsung-65-qled-4k",
-    "price": 750000,
-    "oldPrice": 850000,
-    "category": "tv",
-    "image": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=400&h=400&fit=crop",
-    "description": "TV QLED 4K avec Quantum Dot, HDR10+ et Smart TV intégrée.",
-    "stock": 6,
+    "_id": "17866352222570",
+    "name": "HP EliteBook 840 G3 - Core i5 / 8 Go RAM / 256 Go SSD",
+    "slug": "",
+    "price": 130000,
+    "oldPrice": 150000,
+    "category": "ordinateurs",
+    "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed",
+    "description": "HP EliteBook 840 G3 venu d'Europe/USA, Core i5 6ème Gen, 8Go RAM, 256Go SSD, écran 14 pouces HD/FHD, ultra-fin et résistant.",
+    "stock": 10,
     "isFeatured": false,
-    "rating": { "average": 4.6, "count": 78 },
-    "salesCount": 23
-  },
-  {
-    "_id": "6",
-    "name": "AirPods Pro 2",
-    "slug": "airpods-pro-2",
-    "price": 250000,
-    "oldPrice": 280000,
-    "category": "audio",
-    "image": "https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=400&h=400&fit=crop",
-    "description": "Écouteurs sans fil avec réduction de bruit active et son spatial.",
-    "stock": 35,
-    "isFeatured": true,
-    "rating": { "average": 4.8, "count": 312 },
-    "salesCount": 145
-  },
-  {
-    "_id": "7",
-    "name": "Dell XPS 15",
-    "slug": "dell-xps-15",
-    "price": 1450000,
-    "oldPrice": 1600000,
-    "category": "laptops",
-    "image": "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=400&h=400&fit=crop",
-    "description": "Ultrabook premium avec écran OLED, processeur Intel i9 et design ultra-fin.",
-    "stock": 5,
-    "isFeatured": false,
-    "rating": { "average": 4.7, "count": 56 },
-    "salesCount": 18
-  },
-  {
-    "_id": "8",
-    "name": "Canon EOS R6 Mark II",
-    "slug": "canon-eos-r6-mark-2",
-    "price": 2800000,
-    "oldPrice": 3000000,
-    "category": "cameras",
-    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=400&h=400&fit=crop",
-    "description": "Appareil photo hybride plein format avec autofocus révolutionnaire.",
-    "stock": 3,
-    "isFeatured": false,
-    "rating": { "average": 4.9, "count": 34 },
+    "rating": {
+      "average": 4.7,
+      "count": 24
+    },
     "salesCount": 12
   },
   {
-    "_id": "9",
-    "name": "Nintendo Switch OLED",
-    "slug": "nintendo-switch-oled",
-    "price": 320000,
-    "oldPrice": 350000,
-    "category": "gaming",
-    "image": "https://images.unsplash.com/photo-1578303512597-81e6cc155b3e?w=400&h=400&fit=crop",
-    "description": "Console hybride avec écran OLED 7 pouces et 64GB de stockage.",
-    "stock": 18,
-    "isFeatured": true,
-    "rating": { "average": 4.8, "count": 189 },
-    "salesCount": 76
-  },
-  {
-    "_id": "10",
-    "name": "Sony WH-1000XM5",
-    "slug": "sony-wh-1000xm5",
-    "price": 380000,
-    "oldPrice": 420000,
-    "category": "audio",
-    "image": "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=400&h=400&fit=crop",
-    "description": "Casque à réduction de bruit premium avec son exceptionnel.",
-    "stock": 22,
+    "_id": "17866352222571",
+    "name": "HP EliteBook 840 G3 - Core i7 / 8 Go RAM / 256 Go SSD",
+    "slug": "",
+    "price": 150000,
+    "oldPrice": 170000,
+    "category": "ordinateurs",
+    "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed",
+    "description": "HP EliteBook 840 G3 venu d'Europe/USA, Core i7 6ème Gen, 8Go RAM, 256Go SSD, écran 14 pouces FHD.",
+    "stock": 8,
     "isFeatured": false,
-    "rating": { "average": 4.7, "count": 145 },
-    "salesCount": 54
+    "rating": {
+      "average": 4.8,
+      "count": 18
+    },
+    "salesCount": 9
   },
   {
-    "_id": "11",
-    "name": "iPad Pro 12.9\" M2",
-    "slug": "ipad-pro-12-9-m2",
-    "price": 1450000,
-    "oldPrice": 1600000,
-    "category": "tablets",
-    "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=400&h=400&fit=crop",
-    "description": "Tablette professionnelle avec écran Liquid Retina XDR et puce M2.",
+    "_id": "17866352222572",
+    "name": "HP EliteBook 840 G4 - Core i5 / 8 Go RAM / 256 Go SSD",
+    "slug": "",
+    "price": 150000,
+    "oldPrice": 175000,
+    "category": "ordinateurs",
+    "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed",
+    "description": "HP EliteBook 840 G4 venu d'Europe/USA, Core i5 7ème Gen, 8Go RAM, 256Go SSD, performance et autonomie renforcées.",
+    "stock": 12,
+    "isFeatured": false,
+    "rating": {
+      "average": 4.6,
+      "count": 15
+    },
+    "salesCount": 8
+  },
+  {
+    "_id": "17866352222573",
+    "name": "HP EliteBook 840 G4 - Core i7 / 16 Go RAM / 256 Go SSD",
+    "slug": "",
+    "price": 175000,
+    "oldPrice": 200000,
+    "category": "ordinateurs",
+    "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed",
+    "description": "HP EliteBook 840 G4 venu d'Europe/USA, Core i7 7ème Gen, 16Go RAM, 256Go SSD, écran 14 pouces FHD.",
+    "stock": 7,
+    "isFeatured": false,
+    "rating": {
+      "average": 4.9,
+      "count": 21
+    },
+    "salesCount": 11
+  },
+  {
+    "_id": "17866352222574",
+    "name": "HP EliteBook 840 G5 - Core i5 / 8 Go RAM / 256 Go SSD",
+    "slug": "",
+    "price": 195000,
+    "oldPrice": 220000,
+    "category": "ordinateurs",
+    "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed",
+    "description": "HP EliteBook 840 G5 venu d'Europe/USA, Core i5 8ème Gen Quad-Core, châssis aluminium moderne, 8Go RAM, 256Go SSD.",
+    "stock": 15,
+    "isFeatured": true,
+    "rating": {
+      "average": 4.8,
+      "count": 35
+    },
+    "salesCount": 19
+  },
+  {
+    "_id": "17866352222575",
+    "name": "HP EliteBook 840 G5 - Core i7 / 16 Go RAM / 512 Go SSD",
+    "slug": "",
+    "price": 230000,
+    "oldPrice": 260000,
+    "category": "ordinateurs",
+    "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed",
+    "description": "HP EliteBook 840 G5 venu d'Europe/USA, Core i7 8ème Gen, 16Go RAM, 512Go SSD NVMe.",
+    "stock": 10,
+    "isFeatured": true,
+    "rating": {
+      "average": 4.9,
+      "count": 42
+    },
+    "salesCount": 25
+  },
+  {
+    "_id": "17866352222576",
+    "name": "HP EliteBook 840 G6 - Core i5 / 8 Go RAM / 256 Go SSD",
+    "slug": "",
+    "price": 230000,
+    "oldPrice": 260000,
+    "category": "ordinateurs",
+    "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed",
+    "description": "HP EliteBook 840 G6 venu d'Europe/USA, Core i5 8ème Gen, 8Go RAM, 256Go SSD, sécurité renforcée HP Sure View.",
     "stock": 10,
     "isFeatured": false,
-    "rating": { "average": 4.8, "count": 67 },
+    "rating": {
+      "average": 4.7,
+      "count": 19
+    },
+    "salesCount": 10
+  },
+  {
+    "_id": "17866352222577",
+    "name": "HP EliteBook 840 G6 - Core i7 / 16 Go RAM / 512 Go SSD",
+    "slug": "",
+    "price": 260000,
+    "oldPrice": 290000,
+    "category": "ordinateurs",
+    "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed",
+    "description": "HP EliteBook 840 G6 venu d'Europe/USA, Core i7 8ème Gen, 16Go RAM, 512Go SSD, clavier rétroéclairé.",
+    "stock": 8,
+    "isFeatured": false,
+    "rating": {
+      "average": 4.9,
+      "count": 28
+    },
+    "salesCount": 14
+  },
+  {
+    "_id": "17866352222578",
+    "name": "HP EliteBook 840 G7 - Core i5 / 16 Go RAM / 256 Go SSD",
+    "slug": "",
+    "price": 300000,
+    "oldPrice": 340000,
+    "category": "ordinateurs",
+    "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed",
+    "description": "HP EliteBook 840 G7 venu d'Europe/USA, Core i5 10ème Gen, design ultra-bordures 14 pouces, 16Go RAM, 256Go SSD.",
+    "stock": 6,
+    "isFeatured": true,
+    "rating": {
+      "average": 4.9,
+      "count": 14
+    },
+    "salesCount": 7
+  },
+  {
+    "_id": "17866352222579",
+    "name": "HP EliteBook 840 G7 - Core i7 / 16 Go RAM / 512 Go SSD",
+    "slug": "",
+    "price": 340000,
+    "oldPrice": 380000,
+    "category": "ordinateurs",
+    "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed",
+    "description": "HP EliteBook 840 G7 venu d'Europe/USA, Core i7 10ème Gen, 16Go RAM, 512Go SSD, performances premium.",
+    "stock": 5,
+    "isFeatured": true,
+    "rating": {
+      "average": 5,
+      "count": 16
+    },
+    "salesCount": 9
+  },
+  {
+    "_id": "178663522225710",
+    "name": "HP EliteBook 840 G8 - Core i5 / 16 Go RAM / 512 Go SSD",
+    "slug": "",
+    "price": 390000,
+    "oldPrice": 440000,
+    "category": "ordinateurs",
+    "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed",
+    "description": "HP EliteBook 840 G8 venu d'Europe/USA, Core i5 11ème Gen, 16Go RAM, 512Go SSD NVMe, haut-parleurs Bang & Olufsen.",
+    "stock": 5,
+    "isFeatured": true,
+    "rating": {
+      "average": 5,
+      "count": 11
+    },
+    "salesCount": 6
+  },
+  {
+    "_id": "178663522225711",
+    "name": "HP EliteBook 840 G8 - Core i7 / 16 Go RAM / 512 Go SSD",
+    "slug": "",
+    "price": 430000,
+    "oldPrice": 480000,
+    "category": "ordinateurs",
+    "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed",
+    "description": "HP EliteBook 840 G8 venu d'Europe/USA, Core i7 11ème Gen, 16Go RAM, 512Go SSD NVMe, état quasi-neuf.",
+    "stock": 4,
+    "isFeatured": true,
+    "rating": {
+      "average": 5,
+      "count": 8
+    },
+    "salesCount": 4
+  },
+  {
+    "_id": "178663522225712",
+    "name": "iPhone 8 64 Go - Venant",
+    "slug": "",
+    "price": 80000,
+    "oldPrice": 95000,
+    "category": "smartphones",
+    "image": "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5",
+    "description": "iPhone 8 64Go venant original, testé et garanti, état esthétique irréprochable, batterie >= 85%.",
+    "stock": 15,
+    "isFeatured": false,
+    "rating": {
+      "average": 4.5,
+      "count": 30
+    },
+    "salesCount": 18
+  },
+  {
+    "_id": "178663522225713",
+    "name": "iPhone 8 Plus 64 Go - Venant",
+    "slug": "",
+    "price": 95000,
+    "oldPrice": 115000,
+    "category": "smartphones",
+    "image": "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5",
+    "description": "iPhone 8 Plus 64Go venant, double appareil photo, grand écran 5.5 pouces, batterie >= 85%.",
+    "stock": 12,
+    "isFeatured": false,
+    "rating": {
+      "average": 4.6,
+      "count": 25
+    },
+    "salesCount": 15
+  },
+  {
+    "_id": "178663522225714",
+    "name": "iPhone X 64 Go - Venant",
+    "slug": "",
+    "price": 130000,
+    "oldPrice": 150000,
+    "category": "smartphones",
+    "image": "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5",
+    "description": "iPhone X 64Go venant original, écran Super Retina OLED, Face ID fonctionnel.",
+    "stock": 10,
+    "isFeatured": false,
+    "rating": {
+      "average": 4.6,
+      "count": 40
+    },
+    "salesCount": 22
+  },
+  {
+    "_id": "178663522225715",
+    "name": "iPhone XR 64 Go - Venant",
+    "slug": "",
+    "price": 140000,
+    "oldPrice": 160000,
+    "category": "smartphones",
+    "image": "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5",
+    "description": "iPhone XR 64Go venant, excellente autonomie, écran Liquid Retina 6.1 pouces.",
+    "stock": 14,
+    "isFeatured": true,
+    "rating": {
+      "average": 4.8,
+      "count": 55
+    },
+    "salesCount": 30
+  },
+  {
+    "_id": "178663522225716",
+    "name": "iPhone XR 128 Go - Venant",
+    "slug": "",
+    "price": 155000,
+    "oldPrice": 175000,
+    "category": "smartphones",
+    "image": "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5",
+    "description": "iPhone XR 128Go venant original, autonomie exceptionnelle, idéal pour un usage quotidien.",
+    "stock": 10,
+    "isFeatured": true,
+    "rating": {
+      "average": 4.8,
+      "count": 38
+    },
+    "salesCount": 20
+  },
+  {
+    "_id": "178663522225717",
+    "name": "iPhone XS Max 64 Go - Venant",
+    "slug": "",
+    "price": 170000,
+    "oldPrice": 195000,
+    "category": "smartphones",
+    "image": "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5",
+    "description": "iPhone XS Max 64Go venant, grand écran OLED 6.5 pouces, finition acier inoxydable.",
+    "stock": 8,
+    "isFeatured": false,
+    "rating": {
+      "average": 4.7,
+      "count": 29
+    },
+    "salesCount": 14
+  },
+  {
+    "_id": "178663522225718",
+    "name": "iPhone 11 64 Go - Venant",
+    "slug": "",
+    "price": 195000,
+    "oldPrice": 220000,
+    "category": "smartphones",
+    "image": "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5",
+    "description": "iPhone 11 64Go venant original, double capteur photo ultra grand-angle, puce A13 Bionic.",
+    "stock": 15,
+    "isFeatured": true,
+    "rating": {
+      "average": 4.9,
+      "count": 68
+    },
+    "salesCount": 42
+  },
+  {
+    "_id": "178663522225719",
+    "name": "iPhone 11 128 Go - Venant",
+    "slug": "",
+    "price": 220000,
+    "oldPrice": 245000,
+    "category": "smartphones",
+    "image": "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5",
+    "description": "iPhone 11 128Go venant original, indispensable et performant, batterie vérifiée.",
+    "stock": 12,
+    "isFeatured": true,
+    "rating": {
+      "average": 4.9,
+      "count": 82
+    },
+    "salesCount": 50
+  },
+  {
+    "_id": "178663522225720",
+    "name": "iPhone 12 Mini 64 Go - Venant",
+    "slug": "",
+    "price": 230000,
+    "oldPrice": 260000,
+    "category": "smartphones",
+    "image": "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5",
+    "description": "iPhone 12 Mini 64Go venant, compacité et puissance 5G, écran Super Retina XDR.",
+    "stock": 6,
+    "isFeatured": false,
+    "rating": {
+      "average": 4.6,
+      "count": 12
+    },
+    "salesCount": 6
+  },
+  {
+    "_id": "178663522225721",
+    "name": "iPhone 12 64 Go - Venant",
+    "slug": "",
+    "price": 285000,
+    "oldPrice": 320000,
+    "category": "smartphones",
+    "image": "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5",
+    "description": "iPhone 12 64Go venant, design Ceramic Shield, compatibilité 5G et MagSafe.",
+    "stock": 10,
+    "isFeatured": true,
+    "rating": {
+      "average": 4.9,
+      "count": 45
+    },
+    "salesCount": 27
+  },
+  {
+    "_id": "178663522225722",
+    "name": "iPhone SE (2020) 64 Go - Venant",
+    "slug": "",
+    "price": 100000,
+    "oldPrice": 120000,
+    "category": "smartphones",
+    "image": "https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5",
+    "description": "iPhone SE 2ème génération 64Go venant, puissance de l'A13 Bionic au format compact.",
+    "stock": 10,
+    "isFeatured": false,
+    "rating": {
+      "average": 4.6,
+      "count": 22
+    },
+    "salesCount": 11
+  },
+  {
+    "_id": "178663522225723",
+    "name": "Samsung Galaxy A14 128 Go / 4 Go",
+    "slug": "",
+    "price": 85000,
+    "oldPrice": 100000,
+    "category": "smartphones",
+    "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf",
+    "description": "Samsung Galaxy A14 Neuf/Venant, 128Go stockage, 4Go RAM, triple caméra 50 MP, batterie 5000 mAh.",
+    "stock": 20,
+    "isFeatured": false,
+    "rating": {
+      "average": 4.5,
+      "count": 34
+    },
+    "salesCount": 18
+  },
+  {
+    "_id": "178663522225724",
+    "name": "Samsung Galaxy A15 128 Go / 4 Go",
+    "slug": "",
+    "price": 95000,
+    "oldPrice": 110000,
+    "category": "smartphones",
+    "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf",
+    "description": "Samsung Galaxy A15 Super AMOLED 90Hz, 128Go stockage, 4Go RAM, batterie longue durée 5000 mAh.",
+    "stock": 18,
+    "isFeatured": true,
+    "rating": {
+      "average": 4.7,
+      "count": 26
+    },
+    "salesCount": 15
+  },
+  {
+    "_id": "178663522225725",
+    "name": "Samsung Galaxy A24 128 Go / 6 Go",
+    "slug": "",
+    "price": 120000,
+    "oldPrice": 140000,
+    "category": "smartphones",
+    "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf",
+    "description": "Samsung Galaxy A24, écran Super AMOLED, 6Go RAM, 128Go stockage, stabilisation optique OIS.",
+    "stock": 12,
+    "isFeatured": false,
+    "rating": {
+      "average": 4.7,
+      "count": 19
+    },
+    "salesCount": 10
+  },
+  {
+    "_id": "178663522225726",
+    "name": "Samsung Galaxy A25 5G 128 Go / 6 Go",
+    "slug": "",
+    "price": 135000,
+    "oldPrice": 155000,
+    "category": "smartphones",
+    "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf",
+    "description": "Samsung Galaxy A25 5G, 6Go RAM, 128Go, écran 120Hz Super AMOLED, haut-parleurs stéréo.",
+    "stock": 10,
+    "isFeatured": false,
+    "rating": {
+      "average": 4.8,
+      "count": 15
+    },
+    "salesCount": 8
+  },
+  {
+    "_id": "178663522225727",
+    "name": "Samsung Galaxy A34 5G 128 Go / 8 Go",
+    "slug": "",
+    "price": 160000,
+    "oldPrice": 185000,
+    "category": "smartphones",
+    "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf",
+    "description": "Samsung Galaxy A34 5G, étanche IP67, écran 120Hz, 8Go RAM, 128Go stockage.",
+    "stock": 10,
+    "isFeatured": true,
+    "rating": {
+      "average": 4.8,
+      "count": 23
+    },
+    "salesCount": 12
+  },
+  {
+    "_id": "178663522225728",
+    "name": "Samsung Galaxy A54 5G 128 Go / 8 Go",
+    "slug": "",
+    "price": 185000,
+    "oldPrice": 215000,
+    "category": "smartphones",
+    "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf",
+    "description": "Samsung Galaxy A54 5G, design dos en verre premium, capteur photo 50MP avancé, 8Go RAM.",
+    "stock": 10,
+    "isFeatured": true,
+    "rating": {
+      "average": 4.9,
+      "count": 31
+    },
+    "salesCount": 17
+  },
+  {
+    "_id": "178663522225729",
+    "name": "Samsung Galaxy S10 128 Go - Venant",
+    "slug": "",
+    "price": 125000,
+    "oldPrice": 145000,
+    "category": "smartphones",
+    "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf",
+    "description": "Samsung Galaxy S10 venant original, écran Quad HD+ Dynamic AMOLED, 8Go RAM, 128Go.",
+    "stock": 8,
+    "isFeatured": false,
+    "rating": {
+      "average": 4.6,
+      "count": 27
+    },
+    "salesCount": 14
+  },
+  {
+    "_id": "178663522225730",
+    "name": "Samsung Galaxy S10+ 128 Go - Venant",
+    "slug": "",
+    "price": 145000,
+    "oldPrice": 170000,
+    "category": "smartphones",
+    "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf",
+    "description": "Samsung Galaxy S10+ venant original, grand écran Curved AMOLED, double capteur frontal.",
+    "stock": 6,
+    "isFeatured": false,
+    "rating": {
+      "average": 4.7,
+      "count": 20
+    },
+    "salesCount": 11
+  },
+  {
+    "_id": "178663522225731",
+    "name": "Samsung Galaxy S20 FE 5G - Venant",
+    "slug": "",
+    "price": 165000,
+    "oldPrice": 190000,
+    "category": "smartphones",
+    "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf",
+    "description": "Samsung Galaxy S20 FE 5G, Snapdragon 865, écran 120Hz, zoom x30, 128Go / 6Go RAM.",
+    "stock": 12,
+    "isFeatured": true,
+    "rating": {
+      "average": 4.8,
+      "count": 48
+    },
+    "salesCount": 26
+  },
+  {
+    "_id": "178663522225732",
+    "name": "Samsung Galaxy S21 5G 128 Go - Venant",
+    "slug": "",
+    "price": 195000,
+    "oldPrice": 225000,
+    "category": "smartphones",
+    "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf",
+    "description": "Samsung Galaxy S21 5G venant original, enregistrement 8K, écran Dynamic AMOLED 2X 120Hz.",
+    "stock": 8,
+    "isFeatured": true,
+    "rating": {
+      "average": 4.9,
+      "count": 36
+    },
+    "salesCount": 21
+  },
+  {
+    "_id": "178663522225733",
+    "name": "Chargeur HP Embout Bleu 65W Original",
+    "slug": "",
+    "price": 15000,
+    "oldPrice": 18000,
+    "category": "accessoires",
+    "image": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0",
+    "description": "Chargeur HP original embout bleu (4.5mm x 3.0mm) 19.5V 3.33A 65W, compatible HP EliteBook G3/G4/G5/G6.",
+    "stock": 30,
+    "isFeatured": true,
+    "rating": {
+      "average": 4.9,
+      "count": 60
+    },
+    "salesCount": 45
+  },
+  {
+    "_id": "178663522225734",
+    "name": "Chargeur HP USB-C Type-C 65W Original",
+    "slug": "",
+    "price": 20000,
+    "oldPrice": 25000,
+    "category": "accessoires",
+    "image": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0",
+    "description": "Chargeur USB-C HP 65W original, alimentation rapide pour EliteBook G7/G8, Spectre, Envy et smartphones USB-C.",
+    "stock": 25,
+    "isFeatured": true,
+    "rating": {
+      "average": 4.9,
+      "count": 52
+    },
+    "salesCount": 38
+  },
+  {
+    "_id": "178663522225735",
+    "name": "Sac à dos Antivol & Imperméable PC 15.6\"",
+    "slug": "",
+    "price": 18000,
+    "oldPrice": 22000,
+    "category": "accessoires",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62",
+    "description": "Sac à dos ergonomique pour ordinateurs jusqu'à 15.6 pouces, matière imperméable, port de charge USB externe.",
+    "stock": 25,
+    "isFeatured": true,
+    "rating": {
+      "average": 4.8,
+      "count": 41
+    },
+    "salesCount": 29
+  },
+  {
+    "_id": "178663522225736",
+    "name": "Housse de Protection Antichoc PC 14\"",
+    "slug": "",
+    "price": 8000,
+    "oldPrice": 10000,
+    "category": "accessoires",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62",
+    "description": "Housse de protection rembourrée avec poche accessoire pour HP EliteBook 840 (14 pouces).",
+    "stock": 40,
+    "isFeatured": false,
+    "rating": {
+      "average": 4.7,
+      "count": 33
+    },
+    "salesCount": 22
+  },
+  {
+    "_id": "178663522225737",
+    "name": "Souris Sans Fil Ergonomique HP / Logitech",
+    "slug": "",
+    "price": 10000,
+    "oldPrice": 13000,
+    "category": "accessoires",
+    "image": "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7",
+    "description": "Souris sans fil 2.4 GHz silencieuse et précise, autonomie batterie jusqu'à 12 mois.",
+    "stock": 35,
+    "isFeatured": false,
+    "rating": {
+      "average": 4.6,
+      "count": 28
+    },
+    "salesCount": 19
+  },
+  {
+    "_id": "178663522225738",
+    "name": "Hub USB-C 7-en-1 HDMI 4K / USB 3.0 / SD",
+    "slug": "",
+    "price": 18000,
+    "oldPrice": 22000,
+    "category": "accessoires",
+    "image": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c",
+    "description": "Hub adaptateur USB-C multifonction 7 en 1: HDMI 4K, 3 ports USB 3.0, lecteur SD/MicroSD, charge Power Delivery 87W.",
+    "stock": 20,
+    "isFeatured": true,
+    "rating": {
+      "average": 4.8,
+      "count": 37
+    },
+    "salesCount": 24
+  },
+  {
+    "_id": "178663522225739",
+    "name": "Clé USB 3.0 SanDisk Ultra 64 Go",
+    "slug": "",
+    "price": 7000,
+    "oldPrice": 9000,
+    "category": "accessoires",
+    "image": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b",
+    "description": "Clé USB 3.0 haute vitesse jusqu'à 130 Mo/s, boîtier rétractable résistant.",
+    "stock": 50,
+    "isFeatured": false,
+    "rating": {
+      "average": 4.8,
+      "count": 75
+    },
+    "salesCount": 55
+  },
+  {
+    "_id": "178663522225740",
+    "name": "Disque Dur Externe SSD 512 Go USB-C",
+    "slug": "",
+    "price": 45000,
+    "oldPrice": 52000,
+    "category": "accessoires",
+    "image": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b",
+    "description": "Mini SSD externe ultra-rapide 550 Mo/s, connectique USB-C / USB 3.1 pour sauvegarde PC & Mac.",
+    "stock": 15,
+    "isFeatured": false,
+    "rating": {
+      "average": 4.9,
+      "count": 18
+    },
+    "salesCount": 12
+  },
+  {
+    "_id": "178663522225741",
+    "name": "Chargeur Rapide Apple 20W Type-C Original",
+    "slug": "",
+    "price": 12000,
+    "oldPrice": 15000,
+    "category": "accessoires",
+    "image": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0",
+    "description": "Adaptateur secteur USB-C 20W Apple Power Adapter pour charge rapide des iPhone 8 à 15.",
+    "stock": 40,
+    "isFeatured": true,
+    "rating": {
+      "average": 4.9,
+      "count": 95
+    },
+    "salesCount": 70
+  },
+  {
+    "_id": "178663522225742",
+    "name": "Chargeur Samsung Super Fast Charging 25W",
+    "slug": "",
+    "price": 12000,
+    "oldPrice": 15000,
+    "category": "accessoires",
+    "image": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0",
+    "description": "Chargeur secteur officiel Samsung 25W Type-C Power Delivery 3.0 PPS pour séries A et S.",
+    "stock": 35,
+    "isFeatured": true,
+    "rating": {
+      "average": 4.9,
+      "count": 80
+    },
+    "salesCount": 58
+  },
+  {
+    "_id": "178663522225743",
+    "name": "Câble USB-C vers Lightning Tressé (1m)",
+    "slug": "",
+    "price": 6000,
+    "oldPrice": 8000,
+    "category": "accessoires",
+    "image": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0",
+    "description": "Câble de charge et synchronisation rapide renforcé en nylon tressé incassable.",
+    "stock": 50,
+    "isFeatured": false,
+    "rating": {
+      "average": 4.7,
+      "count": 60
+    },
+    "salesCount": 42
+  },
+  {
+    "_id": "178663522225744",
+    "name": "Câble USB-C vers USB-C 60W Tressé (1m)",
+    "slug": "",
+    "price": 6000,
+    "oldPrice": 8000,
+    "category": "accessoires",
+    "image": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0",
+    "description": "Câble USB-C haut débit pour charge rapide smartphone et ordinateur portable.",
+    "stock": 50,
+    "isFeatured": false,
+    "rating": {
+      "average": 4.7,
+      "count": 50
+    },
+    "salesCount": 36
+  },
+  {
+    "_id": "178663522225745",
+    "name": "Power Bank Anker / Remax 20 000 mAh",
+    "slug": "",
+    "price": 18000,
+    "oldPrice": 22000,
+    "category": "accessoires",
+    "image": "https://images.unsplash.com/photo-1609592424074-ed2d46e27173",
+    "description": "Batterie externe haute capacité 20 000 mAh avec charge rapide dual USB et Type-C, affichage LED.",
+    "stock": 25,
+    "isFeatured": true,
+    "rating": {
+      "average": 4.8,
+      "count": 54
+    },
+    "salesCount": 38
+  },
+  {
+    "_id": "178663522225746",
+    "name": "Coque Antichoc Transparente Magsafe iPhone",
+    "slug": "",
+    "price": 4000,
+    "oldPrice": 6000,
+    "category": "accessoires",
+    "image": "https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb",
+    "description": "Coque de protection transparente renforcée aux coins avec anneau magnétique Magsafe.",
+    "stock": 60,
+    "isFeatured": false,
+    "rating": {
+      "average": 4.6,
+      "count": 40
+    },
     "salesCount": 28
   },
   {
-    "_id": "12",
-    "name": "LG Climatiseur Inverter 18000 BTU",
-    "slug": "lg-clim-inverter-18000",
-    "price": 420000,
-    "oldPrice": 480000,
-    "category": "climatiseurs",
-    "image": "https://images.unsplash.com/photo-1631567091196-0d83185e6c7b?w=400&h=400&fit=crop",
-    "description": "Climatiseur inverter économique avec technologie de refroidissement rapide.",
-    "stock": 8,
+    "_id": "178663522225747",
+    "name": "Verre Trempé Incassable 9H Privacy (Anti-Espion)",
+    "slug": "",
+    "price": 3500,
+    "oldPrice": 5000,
+    "category": "accessoires",
+    "image": "https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb",
+    "description": "Film de protection en verre trempé anti-espion haute résistance pour iPhone et Samsung.",
+    "stock": 100,
     "isFeatured": false,
-    "rating": { "average": 4.5, "count": 45 },
-    "salesCount": 19
+    "rating": {
+      "average": 4.5,
+      "count": 110
+    },
+    "salesCount": 80
+  },
+  {
+    "_id": "178663522225748",
+    "name": "Écouteurs Sans Fil Bluetooth TWS AirPods Pro",
+    "slug": "",
+    "price": 25000,
+    "oldPrice": 30000,
+    "category": "accessoires",
+    "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df",
+    "description": "Écouteurs sans fil avec réduction de bruit active, boîtier de charge sans fil, son immersif.",
+    "stock": 20,
+    "isFeatured": true,
+    "rating": {
+      "average": 4.8,
+      "count": 62
+    },
+    "salesCount": 41
+  },
+  {
+    "_id": "178663522225749",
+    "name": "Gamepad Bluetooth Sans Fil pour Smartphone & PC",
+    "slug": "",
+    "price": 22000,
+    "oldPrice": 28000,
+    "category": "accessoires",
+    "image": "https://images.unsplash.com/photo-1592840496694-26d035b52b48",
+    "description": "Manette de jeu Bluetooth sans fil avec support rétractable pour téléphone, compatible Android, iOS et PC.",
+    "stock": 15,
+    "isFeatured": true,
+    "rating": {
+      "average": 4.9,
+      "count": 39
+    },
+    "salesCount": 27
   }
 ]
