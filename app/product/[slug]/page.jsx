@@ -2,21 +2,31 @@
 
 import { useState, useEffect } from 'react'
 import products from '@/data/products.json'
-import { ShoppingCart, Heart, Star, Truck, Shield, RotateCcw } from 'lucide-react'
+import { ShoppingCart, Star, Truck, Shield, RotateCcw } from 'lucide-react'
 import { formatPrice } from '@/lib/utils'
 import ProductCard from '@/components/ProductCard'
 
 export default function ProductPage({ params }) {
   const [product, setProduct] = useState(null)
   const [mounted, setMounted] = useState(false)
+  const [slug, setSlug] = useState(null)
 
   useEffect(() => {
+    const getSlug = async () => {
+      const resolvedParams = await params
+      setSlug(resolvedParams.slug)
+    }
+    getSlug()
+  }, [params])
+
+  useEffect(() => {
+    if (!slug) return
     setMounted(true)
-    // Dans un Client Component, params est déjà résolu
-    const slug = params.slug
     const foundProduct = products.find(p => p.slug === slug)
     setProduct(foundProduct)
-  }, [params.slug])
+  }, [slug])
+
+  if (!mounted) return <div className="min-h-screen flex items-center justify-center">Chargement...</div>
   
   if (!product) {
     return (
@@ -26,11 +36,11 @@ export default function ProductPage({ params }) {
     )
   }
 
+  const discount = product.oldPrice ? Math.round((1 - product.price / product.oldPrice) * 100) : 0
+
   const relatedProducts = products
     .filter(p => p.category === product.category && p._id !== product._id)
     .slice(0, 4)
-
-  const discount = product.oldPrice ? Math.round((1 - product.price / product.oldPrice) * 100) : 0
 
   const addToCart = () => {
     const cart = JSON.parse(localStorage.getItem('cart') || '[]')
@@ -99,19 +109,16 @@ export default function ProductPage({ params }) {
             </div>
 
             {/* Description */}
-            <p className="text-gray-600 mb-8 leading-relaxed">{product.description}</p>
+            <p className="text-gray-600 mb-8 leading-relaxed">{product.description || 'Description non disponible'}</p>
 
             {/* Actions */}
-            <div className="flex gap-4 mb-8">
+            <div className="mb-8">
               <button
                 onClick={addToCart}
-                className="flex-1 bg-blue-600 hover:bg-blue-700 text-white py-4 rounded-xl font-bold text-lg transition flex items-center justify-center gap-2"
+                className="w-full bg-gradient-to-r from-blue-600 to-cyan-500 hover:from-blue-700 hover:to-cyan-600 text-white py-4 rounded-xl font-bold text-lg transition-all shadow-lg hover:shadow-xl transform hover:scale-[1.02] flex items-center justify-center gap-3"
               >
                 <ShoppingCart size={24} />
                 Ajouter au panier
-              </button>
-              <button className="p-4 border-2 border-gray-300 hover:border-red-500 hover:text-red-500 rounded-xl transition">
-                <Heart size={24} />
               </button>
             </div>
 

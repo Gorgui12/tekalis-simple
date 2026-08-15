@@ -2,7 +2,7 @@
   {
     "_id": "17866352222570",
     "name": "HP EliteBook 840 G3 - Core i5 / 8 Go RAM / 256 Go SSD",
-    "slug": "",
+    "slug": "hp-elitebook-840-g3-core-i5-8-go-ram-256-go-ssd",
     "price": 130000,
     "oldPrice": 150000,
     "category": "ordinateurs",
@@ -19,7 +19,7 @@
   {
     "_id": "17866352222571",
     "name": "HP EliteBook 840 G3 - Core i7 / 8 Go RAM / 256 Go SSD",
-    "slug": "",
+    "slug": "hp-elitebook-840-g3-core-i7-8-go-ram-256-go-ssd",
     "price": 150000,
     "oldPrice": 170000,
     "category": "ordinateurs",
@@ -36,7 +36,7 @@
   {
     "_id": "17866352222572",
     "name": "HP EliteBook 840 G4 - Core i5 / 8 Go RAM / 256 Go SSD",
-    "slug": "",
+    "slug": "hp-elitebook-840-g4-core-i5-8-go-ram-256-go-ssd",
     "price": 150000,
     "oldPrice": 175000,
     "category": "ordinateurs",
@@ -53,7 +53,7 @@
   {
     "_id": "17866352222573",
     "name": "HP EliteBook 840 G4 - Core i7 / 16 Go RAM / 256 Go SSD",
-    "slug": "",
+    "slug": "hp-elitebook-840-g4-core-i7-16-go-ram-256-go-ssd",
     "price": 175000,
     "oldPrice": 200000,
     "category": "ordinateurs",
@@ -70,7 +70,7 @@
   {
     "_id": "17866352222574",
     "name": "HP EliteBook 840 G5 - Core i5 / 8 Go RAM / 256 Go SSD",
-    "slug": "",
+    "slug": "hp-elitebook-840-g5-core-i5-8-go-ram-256-go-ssd",
     "price": 195000,
     "oldPrice": 220000,
     "category": "ordinateurs",
@@ -87,7 +87,7 @@
   {
     "_id": "17866352222575",
     "name": "HP EliteBook 840 G5 - Core i7 / 16 Go RAM / 512 Go SSD",
-    "slug": "",
+    "slug": "hp-elitebook-840-g5-core-i7-16-go-ram-512-go-ssd",
     "price": 230000,
     "oldPrice": 260000,
     "category": "ordinateurs",
@@ -104,7 +104,7 @@
   {
     "_id": "17866352222576",
     "name": "HP EliteBook 840 G6 - Core i5 / 8 Go RAM / 256 Go SSD",
-    "slug": "",
+    "slug": "hp-elitebook-840-g6-core-i5-8-go-ram-256-go-ssd",
     "price": 230000,
     "oldPrice": 260000,
     "category": "ordinateurs",
@@ -121,7 +121,7 @@
   {
     "_id": "17866352222577",
     "name": "HP EliteBook 840 G6 - Core i7 / 16 Go RAM / 512 Go SSD",
-    "slug": "",
+    "slug": "hp-elitebook-840-g6-core-i7-16-go-ram-512-go-ssd",
     "price": 260000,
     "oldPrice": 290000,
     "category": "ordinateurs",
@@ -138,7 +138,7 @@
   {
     "_id": "17866352222578",
     "name": "HP EliteBook 840 G7 - Core i5 / 16 Go RAM / 256 Go SSD",
-    "slug": "",
+    "slug": "hp-elitebook-840-g7-core-i5-16-go-ram-256-go-ssd",
     "price": 300000,
     "oldPrice": 340000,
     "category": "ordinateurs",
@@ -155,7 +155,7 @@
   {
     "_id": "17866352222579",
     "name": "HP EliteBook 840 G7 - Core i7 / 16 Go RAM / 512 Go SSD",
-    "slug": "",
+    "slug": "hp-elitebook-840-g7-core-i7-16-go-ram-512-go-ssd",
     "price": 340000,
     "oldPrice": 380000,
     "category": "ordinateurs",
@@ -172,7 +172,7 @@
   {
     "_id": "178663522225710",
     "name": "HP EliteBook 840 G8 - Core i5 / 16 Go RAM / 512 Go SSD",
-    "slug": "",
+    "slug": "hp-elitebook-840-g8-core-i5-16-go-ram-512-go-ssd",
     "price": 390000,
     "oldPrice": 440000,
     "category": "ordinateurs",
@@ -189,7 +189,7 @@
   {
     "_id": "178663522225711",
     "name": "HP EliteBook 840 G8 - Core i7 / 16 Go RAM / 512 Go SSD",
-    "slug": "",
+    "slug": "hp-elitebook-840-g8-core-i7-16-go-ram-512-go-ssd",
     "price": 430000,
     "oldPrice": 480000,
     "category": "ordinateurs",
@@ -206,7 +206,7 @@
   {
     "_id": "178663522225712",
     "name": "iPhone 8 64 Go - Venant",
-    "slug": "",
+    "slug": "iphone-8-64-go-venant",
     "price": 80000,
     "oldPrice": 95000,
     "category": "smartphones",
@@ -223,7 +223,7 @@
   {
     "_id": "178663522225713",
     "name": "iPhone 8 Plus 64 Go - Venant",
-    "slug": "",
+    "slug": "iphone-8-plus-64-go-venant",
     "price": 95000,
     "oldPrice": 115000,
     "category": "smartphones",
@@ -240,7 +240,7 @@
   {
     "_id": "178663522225714",
     "name": "iPhone X 64 Go - Venant",
-    "slug": "",
+    "slug": "iphone-x-64-go-venant",
     "price": 130000,
     "oldPrice": 150000,
     "category": "smartphones",
@@ -257,7 +257,7 @@
   {
     "_id": "178663522225715",
     "name": "iPhone XR 64 Go - Venant",
-    "slug": "",
+    "slug": "iphone-xr-64-go-venant",
     "price": 140000,
     "oldPrice": 160000,
     "category": "smartphones",
@@ -274,7 +274,7 @@
   {
     "_id": "178663522225716",
     "name": "iPhone XR 128 Go - Venant",
-    "slug": "",
+    "slug": "iphone-xr-128-go-venant",
     "price": 155000,
     "oldPrice": 175000,
     "category": "smartphones",
@@ -291,7 +291,7 @@
   {
     "_id": "178663522225717",
     "name": "iPhone XS Max 64 Go - Venant",
-    "slug": "",
+    "slug": "iphone-xs-max-64-go-venant",
     "price": 170000,
     "oldPrice": 195000,
     "category": "smartphones",
@@ -308,7 +308,7 @@
   {
     "_id": "178663522225718",
     "name": "iPhone 11 64 Go - Venant",
-    "slug": "",
+    "slug": "iphone-11-64-go-venant",
     "price": 195000,
     "oldPrice": 220000,
     "category": "smartphones",
@@ -325,7 +325,7 @@
   {
     "_id": "178663522225719",
     "name": "iPhone 11 128 Go - Venant",
-    "slug": "",
+    "slug": "iphone-11-128-go-venant",
     "price": 220000,
     "oldPrice": 245000,
     "category": "smartphones",
@@ -342,7 +342,7 @@
   {
     "_id": "178663522225720",
     "name": "iPhone 12 Mini 64 Go - Venant",
-    "slug": "",
+    "slug": "iphone-12-mini-64-go-venant",
     "price": 230000,
     "oldPrice": 260000,
     "category": "smartphones",
@@ -359,7 +359,7 @@
   {
     "_id": "178663522225721",
     "name": "iPhone 12 64 Go - Venant",
-    "slug": "",
+    "slug": "iphone-12-64-go-venant",
     "price": 285000,
     "oldPrice": 320000,
     "category": "smartphones",
@@ -376,7 +376,7 @@
   {
     "_id": "178663522225722",
     "name": "iPhone SE (2020) 64 Go - Venant",
-    "slug": "",
+    "slug": "iphone-se-2020-64-go-venant",
     "price": 100000,
     "oldPrice": 120000,
     "category": "smartphones",
@@ -393,7 +393,7 @@
   {
     "_id": "178663522225723",
     "name": "Samsung Galaxy A14 128 Go / 4 Go",
-    "slug": "",
+    "slug": "samsung-galaxy-a14-128-go-4-go",
     "price": 85000,
     "oldPrice": 100000,
     "category": "smartphones",
@@ -410,7 +410,7 @@
   {
     "_id": "178663522225724",
     "name": "Samsung Galaxy A15 128 Go / 4 Go",
-    "slug": "",
+    "slug": "samsung-galaxy-a15-128-go-4-go",
     "price": 95000,
     "oldPrice": 110000,
     "category": "smartphones",
@@ -427,7 +427,7 @@
   {
     "_id": "178663522225725",
     "name": "Samsung Galaxy A24 128 Go / 6 Go",
-    "slug": "",
+    "slug": "samsung-galaxy-a24-128-go-6-go",
     "price": 120000,
     "oldPrice": 140000,
     "category": "smartphones",
@@ -444,7 +444,7 @@
   {
     "_id": "178663522225726",
     "name": "Samsung Galaxy A25 5G 128 Go / 6 Go",
-    "slug": "",
+    "slug": "samsung-galaxy-a25-5g-128-go-6-go",
     "price": 135000,
     "oldPrice": 155000,
     "category": "smartphones",
@@ -461,7 +461,7 @@
   {
     "_id": "178663522225727",
     "name": "Samsung Galaxy A34 5G 128 Go / 8 Go",
-    "slug": "",
+    "slug": "samsung-galaxy-a34-5g-128-go-8-go",
     "price": 160000,
     "oldPrice": 185000,
     "category": "smartphones",
@@ -478,7 +478,7 @@
   {
     "_id": "178663522225728",
     "name": "Samsung Galaxy A54 5G 128 Go / 8 Go",
-    "slug": "",
+    "slug": "samsung-galaxy-a54-5g-128-go-8-go",
     "price": 185000,
     "oldPrice": 215000,
     "category": "smartphones",
@@ -495,7 +495,7 @@
   {
     "_id": "178663522225729",
     "name": "Samsung Galaxy S10 128 Go - Venant",
-    "slug": "",
+    "slug": "samsung-galaxy-s10-128-go-venant",
     "price": 125000,
     "oldPrice": 145000,
     "category": "smartphones",
@@ -512,7 +512,7 @@
   {
     "_id": "178663522225730",
     "name": "Samsung Galaxy S10+ 128 Go - Venant",
-    "slug": "",
+    "slug": "samsung-galaxy-s10-128-go-venant",
     "price": 145000,
     "oldPrice": 170000,
     "category": "smartphones",
@@ -529,7 +529,7 @@
   {
     "_id": "178663522225731",
     "name": "Samsung Galaxy S20 FE 5G - Venant",
-    "slug": "",
+    "slug": "samsung-galaxy-s20-fe-5g-venant",
     "price": 165000,
     "oldPrice": 190000,
     "category": "smartphones",
@@ -546,7 +546,7 @@
   {
     "_id": "178663522225732",
     "name": "Samsung Galaxy S21 5G 128 Go - Venant",
-    "slug": "",
+    "slug": "samsung-galaxy-s21-5g-128-go-venant",
     "price": 195000,
     "oldPrice": 225000,
     "category": "smartphones",
@@ -563,7 +563,7 @@
   {
     "_id": "178663522225733",
     "name": "Chargeur HP Embout Bleu 65W Original",
-    "slug": "",
+    "slug": "chargeur-hp-embout-bleu-65w-original",
     "price": 15000,
     "oldPrice": 18000,
     "category": "accessoires",
@@ -580,7 +580,7 @@
   {
     "_id": "178663522225734",
     "name": "Chargeur HP USB-C Type-C 65W Original",
-    "slug": "",
+    "slug": "chargeur-hp-usb-c-type-c-65w-original",
     "price": 20000,
     "oldPrice": 25000,
     "category": "accessoires",
@@ -597,7 +597,7 @@
   {
     "_id": "178663522225735",
     "name": "Sac à dos Antivol & Imperméable PC 15.6\"",
-    "slug": "",
+    "slug": "sac-a-dos-antivol-impermeable-pc-156",
     "price": 18000,
     "oldPrice": 22000,
     "category": "accessoires",
@@ -614,7 +614,7 @@
   {
     "_id": "178663522225736",
     "name": "Housse de Protection Antichoc PC 14\"",
-    "slug": "",
+    "slug": "housse-de-protection-antichoc-pc-14",
     "price": 8000,
     "oldPrice": 10000,
     "category": "accessoires",
@@ -631,7 +631,7 @@
   {
     "_id": "178663522225737",
     "name": "Souris Sans Fil Ergonomique HP / Logitech",
-    "slug": "",
+    "slug": "souris-sans-fil-ergonomique-hp-logitech",
     "price": 10000,
     "oldPrice": 13000,
     "category": "accessoires",
@@ -648,7 +648,7 @@
   {
     "_id": "178663522225738",
     "name": "Hub USB-C 7-en-1 HDMI 4K / USB 3.0 / SD",
-    "slug": "",
+    "slug": "hub-usb-c-7-en-1-hdmi-4k-usb-30-sd",
     "price": 18000,
     "oldPrice": 22000,
     "category": "accessoires",
@@ -665,7 +665,7 @@
   {
     "_id": "178663522225739",
     "name": "Clé USB 3.0 SanDisk Ultra 64 Go",
-    "slug": "",
+    "slug": "cle-usb-30-sandisk-ultra-64-go",
     "price": 7000,
     "oldPrice": 9000,
     "category": "accessoires",
@@ -682,7 +682,7 @@
   {
     "_id": "178663522225740",
     "name": "Disque Dur Externe SSD 512 Go USB-C",
-    "slug": "",
+    "slug": "disque-dur-externe-ssd-512-go-usb-c",
     "price": 45000,
     "oldPrice": 52000,
     "category": "accessoires",
@@ -699,7 +699,7 @@
   {
     "_id": "178663522225741",
     "name": "Chargeur Rapide Apple 20W Type-C Original",
-    "slug": "",
+    "slug": "chargeur-rapide-apple-20w-type-c-original",
     "price": 12000,
     "oldPrice": 15000,
     "category": "accessoires",
@@ -716,7 +716,7 @@
   {
     "_id": "178663522225742",
     "name": "Chargeur Samsung Super Fast Charging 25W",
-    "slug": "",
+    "slug": "chargeur-samsung-super-fast-charging-25w",
     "price": 12000,
     "oldPrice": 15000,
     "category": "accessoires",
@@ -733,7 +733,7 @@
   {
     "_id": "178663522225743",
     "name": "Câble USB-C vers Lightning Tressé (1m)",
-    "slug": "",
+    "slug": "cable-usb-c-vers-lightning-tresse-1m",
     "price": 6000,
     "oldPrice": 8000,
     "category": "accessoires",
@@ -750,7 +750,7 @@
   {
     "_id": "178663522225744",
     "name": "Câble USB-C vers USB-C 60W Tressé (1m)",
-    "slug": "",
+    "slug": "cable-usb-c-vers-usb-c-60w-tresse-1m",
     "price": 6000,
     "oldPrice": 8000,
     "category": "accessoires",
@@ -767,7 +767,7 @@
   {
     "_id": "178663522225745",
     "name": "Power Bank Anker / Remax 20 000 mAh",
-    "slug": "",
+    "slug": "power-bank-anker-remax-20-000-mah",
     "price": 18000,
     "oldPrice": 22000,
     "category": "accessoires",
@@ -784,7 +784,7 @@
   {
     "_id": "178663522225746",
     "name": "Coque Antichoc Transparente Magsafe iPhone",
-    "slug": "",
+    "slug": "coque-antichoc-transparente-magsafe-iphone",
     "price": 4000,
     "oldPrice": 6000,
     "category": "accessoires",
@@ -801,7 +801,7 @@
   {
     "_id": "178663522225747",
     "name": "Verre Trempé Incassable 9H Privacy (Anti-Espion)",
-    "slug": "",
+    "slug": "verre-trempe-incassable-9h-privacy-anti-espion",
     "price": 3500,
     "oldPrice": 5000,
     "category": "accessoires",
@@ -818,7 +818,7 @@
   {
     "_id": "178663522225748",
     "name": "Écouteurs Sans Fil Bluetooth TWS AirPods Pro",
-    "slug": "",
+    "slug": "ecouteurs-sans-fil-bluetooth-tws-airpods-pro",
     "price": 25000,
     "oldPrice": 30000,
     "category": "accessoires",
@@ -835,7 +835,7 @@
   {
     "_id": "178663522225749",
     "name": "Gamepad Bluetooth Sans Fil pour Smartphone & PC",
-    "slug": "",
+    "slug": "gamepad-bluetooth-sans-fil-pour-smartphone-pc",
     "price": 22000,
     "oldPrice": 28000,
     "category": "accessoires",

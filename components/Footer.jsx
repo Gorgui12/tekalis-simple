@@ -1,7 +1,7 @@
 "use client"
 
 import Link from 'next/link'
-import { Facebook, Instagram, Twitter, Mail, Phone, MapPin, ArrowUp } from 'lucide-react'
+import { Mail, Phone, MapPin, ArrowUp } from 'lucide-react'
 
 export default function Footer() {
   const scrollToTop = () => {
@@ -71,19 +71,16 @@ export default function Footer() {
 
           {/* Social & Payment */}
           <div>
-            <h4 className="text-lg font-bold mb-4">Suivez-nous</h4>
-            <div className="flex gap-3 mb-6">
-              <a href="https://facebook.com/tekalis" target="_blank" rel="noopener noreferrer" className="w-10 h-10 bg-white/10 hover:bg-blue-600 rounded-full flex items-center justify-center transition">
-                <Facebook size={20} />
-              </a>
-              <a href="https://instagram.com/_tekalis_" target="_blank" rel="noopener noreferrer" className="w-10 h-10 bg-white/10 hover:bg-pink-600 rounded-full flex items-center justify-center transition">
-                <Instagram size={20} />
-              </a>
-              <a href="https://twitter.com/tekalis" target="_blank" rel="noopener noreferrer" className="w-10 h-10 bg-white/10 hover:bg-blue-400 rounded-full flex items-center justify-center transition">
-                <Twitter size={20} />
-              </a>
-            </div>
-            <h4 className="text-lg font-bold mb-3">Moyens de paiement</h4>
+            <h4 className="text-lg font-bold mb-4">Contactez-nous</h4>
+            <a
+              href="https://wa.me/221786346946"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg transition mb-4"
+            >
+              💬 WhatsApp Direct
+            </a>
+            <h4 className="text-lg font-bold mb-3 mt-6">Moyens de paiement</h4>
             <div className="flex flex-wrap gap-2">
               <span className="bg-white/10 px-3 py-1 rounded text-xs">Wave</span>
               <span className="bg-white/10 px-3 py-1 rounded text-xs">Orange Money</span>

@@ -1,6 +1,6 @@
 "use client"
 
-import { ShoppingCart, Heart, Star } from 'lucide-react'
+import { ShoppingCart, Star } from 'lucide-react'
 import { formatPrice } from '@/lib/utils'
 
 export default function ProductCard({ product }) {
@@ -19,15 +19,6 @@ export default function ProductCard({ product }) {
     
     localStorage.setItem('cart', JSON.stringify(cart))
     window.dispatchEvent(new Event('cart-updated'))
-  }
-
-  const addToWishlist = (e) => {
-    e.preventDefault()
-    const wishlist = JSON.parse(localStorage.getItem('wishlist') || '[]')
-    if (!wishlist.find(item => item._id === product._id)) {
-      wishlist.push(product)
-      localStorage.setItem('wishlist', JSON.stringify(wishlist))
-    }
   }
 
   return (
@@ -52,19 +43,13 @@ export default function ProductCard({ product }) {
           )}
           
           {/* Quick actions */}
-          <div className="absolute bottom-3 left-3 right-3 flex gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+          <div className="absolute bottom-3 left-3 right-3 opacity-0 group-hover:opacity-100 transition-opacity">
             <button
               onClick={addToCart}
-              className="flex-1 bg-blue-600 hover:bg-blue-700 text-white py-2 rounded-lg flex items-center justify-center gap-1 text-sm font-medium transition"
+              className="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 rounded-lg flex items-center justify-center gap-2 text-sm font-medium transition shadow-lg"
             >
               <ShoppingCart size={16} />
-              Ajouter
-            </button>
-            <button
-              onClick={addToWishlist}
-              className="bg-white hover:bg-red-50 text-gray-700 hover:text-red-500 p-2 rounded-lg transition"
-            >
-              <Heart size={18} />
+              Ajouter au panier
             </button>
           </div>
         </div>

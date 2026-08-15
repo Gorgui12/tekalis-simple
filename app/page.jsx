@@ -18,6 +18,8 @@ export default function HomePage() {
     setBestSellers(best)
   }, [])
 
+  if (!mounted) return <div className="min-h-screen flex items-center justify-center">Chargement...</div>
+
   const categories = [
     { name: 'Smartphones', icon: Smartphone, slug: 'smartphones', color: 'from-blue-500 to-cyan-500', image: 'https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&h=400&fit=crop' },
     { name: 'Laptops', icon: Laptop, slug: 'laptops', color: 'from-indigo-500 to-purple-500', image: 'https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&h=400&fit=crop' },
@@ -31,58 +33,92 @@ export default function HomePage() {
 
   return (
     <div className="min-h-screen">
-      {/* Hero Section - Optimisé pour conversion */}
-      <section className="bg-gradient-to-r from-blue-600 via-purple-600 to-indigo-600 text-white pt-32 pb-20 relative overflow-hidden">
-        <div className="absolute inset-0 bg-black/10"></div>
-        <div className="container mx-auto px-4 text-center relative z-10">
-          {/* Badge d'urgence */}
-          <div className="inline-flex items-center gap-2 bg-red-500 text-white px-4 py-2 rounded-full text-sm font-bold mb-6 animate-pulse">
-            <Clock size={16} />
-            OFFRE LIMITÉE -30% sur sélection
-          </div>
-          
-          <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
-            Votre Boutique Tech au Sénégal
-          </h1>
-          <p className="text-xl md:text-2xl mb-4 text-blue-100">
-            Smartphones, Laptops, Gaming, TV
-          </p>
-          <p className="text-lg mb-8 text-blue-200">
-            🚚 Livraison GRATUITE à Dakar • 💯 Garantie 12 mois • 💳 Paiement à la livraison
-          </p>
-          
-          {/* Social proof */}
-          <div className="flex items-center justify-center gap-6 mb-8 text-sm">
-            <div className="flex items-center gap-2">
-              <div className="flex -space-x-2">
-                {[...Array(4)].map((_, i) => (
-                  <div key={i} className="w-8 h-8 bg-white/30 rounded-full border-2 border-white"></div>
-                ))}
+      {/* Hero Section - Plus vivant avec vraies images */}
+      <section className="relative min-h-[600px] flex items-center overflow-hidden">
+        {/* Background image */}
+        <div className="absolute inset-0">
+          <img 
+            src="https://images.unsplash.com/photo-1550009158-9ebf69173e03?w=1920&h=1080&fit=crop" 
+            alt="Tech products" 
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-black/70"></div>
+        </div>
+        
+        <div className="container mx-auto px-4 relative z-10 pt-24 pb-16">
+          <div className="max-w-4xl">
+            {/* Badge promo */}
+            <div className="inline-flex items-center gap-2 bg-gradient-to-r from-red-500 to-orange-500 text-white px-4 py-2 rounded-full text-sm font-bold mb-6 animate-pulse shadow-lg">
+              <Flame className="size-4" />
+              PROMO SPÉCIALE -30% sur smartphones
+            </div>
+            
+            <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
+              La Tech Premium au 
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-400"> Sénégal</span>
+            </h1>
+            
+            <p className="text-xl md:text-2xl text-gray-200 mb-8 leading-relaxed">
+              Smartphones, Laptops, Gaming & Accessoires certifiés. 
+              <span className="text-white font-semibold"> Qualité garantie, prix imbattables.</span>
+            </p>
+            
+            {/* Features rapides */}
+            <div className="flex flex-wrap gap-4 mb-8">
+              <div className="flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-lg">
+                <Truck className="text-green-400" size={20} />
+                <span className="text-white text-sm font-medium">Livraison gratuite Dakar</span>
               </div>
-              <span>+500 clients satisfaits</span>
+              <div className="flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-lg">
+                <Shield className="text-blue-400" size={20} />
+                <span className="text-white text-sm font-medium">Garantie 12 mois</span>
+              </div>
+              <div className="flex items-center gap-2 bg-white/10 backdrop-blur-sm px-4 py-2 rounded-lg">
+                <CreditCard className="text-purple-400" size={20} />
+                <span className="text-white text-sm font-medium">Paiement à la livraison</span>
+              </div>
             </div>
-            <div className="flex items-center gap-1">
-              <CheckCircle2 size={16} className="text-green-300" />
-              <span>4.8/5 avis</span>
+            
+            {/* CTA Buttons */}
+            <div className="flex flex-col sm:flex-row gap-4">
+              <a
+                href="/products"
+                className="bg-gradient-to-r from-blue-500 to-cyan-500 hover:from-blue-600 hover:to-cyan-600 text-white px-8 py-4 rounded-xl font-bold text-lg transition-all shadow-2xl hover:shadow-blue-500/50 transform hover:scale-105 flex items-center justify-center gap-2"
+              >
+                <Zap className="size-5" />
+                Découvrir les offres
+              </a>
+              <a
+                href="https://wa.me/221786346946"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="bg-white hover:bg-gray-100 text-gray-900 px-8 py-4 rounded-xl font-bold text-lg transition-all shadow-2xl hover:shadow-xl transform hover:scale-105 flex items-center justify-center gap-2"
+              >
+                💬 WhatsApp Direct
+              </a>
             </div>
-          </div>
-
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a
-              href="/products"
-              className="bg-white text-blue-600 px-8 py-4 rounded-lg font-bold text-lg hover:bg-gray-100 transition shadow-xl hover:shadow-2xl transform hover:scale-105"
-            >
-              <Zap className="inline mr-2" size={20} />
-              Voir les offres
-            </a>
-            <a
-              href="https://wa.me/221786346946"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-lg font-bold text-lg transition shadow-xl hover:shadow-2xl transform hover:scale-105 flex items-center justify-center gap-2"
-            >
-              💬 WhatsApp Gratuit
-            </a>
+            
+            {/* Social proof */}
+            <div className="mt-8 flex items-center gap-6 text-gray-300">
+              <div className="flex items-center gap-2">
+                <div className="flex -space-x-3">
+                  {[...Array(4)].map((_, i) => (
+                    <div key={i} className="w-10 h-10 bg-gradient-to-br from-blue-400 to-purple-400 rounded-full border-2 border-white/20 flex items-center justify-center text-white text-xs font-bold">
+                      {i + 1}
+                    </div>
+                  ))}
+                </div>
+                <span className="text-sm">+500 clients heureux</span>
+              </div>
+              <div className="flex items-center gap-1">
+                <div className="flex text-yellow-400">
+                  {[...Array(5)].map((_, i) => (
+                    <span key={i}>★</span>
+                  ))}
+                </div>
+                <span className="text-sm">4.9/5 avis</span>
+              </div>
+            </div>
           </div>
         </div>
       </section>

@@ -2,7 +2,7 @@
 
 import Link from 'next/link'
 import { useState, useEffect } from 'react'
-import { Menu, X, ShoppingCart, Search, User, Heart } from 'lucide-react'
+import { Menu, X, ShoppingCart, Search, Phone } from 'lucide-react'
 
 export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
@@ -19,79 +19,89 @@ export default function Navbar() {
   useEffect(() => {
     const cart = JSON.parse(localStorage.getItem('cart') || '[]')
     setCartCount(cart.reduce((sum, item) => sum + item.quantity, 0))
+    
+    // Listen for cart updates
+    const handleCartUpdate = () => {
+      const updatedCart = JSON.parse(localStorage.getItem('cart') || '[]')
+      setCartCount(updatedCart.reduce((sum, item) => sum + item.quantity, 0))
+    }
+    
+    window.addEventListener('cart-updated', handleCartUpdate)
+    return () => window.removeEventListener('cart-updated', handleCartUpdate)
   }, [])
 
   const categories = [
     { name: 'Smartphones', href: '/category/smartphones' },
     { name: 'Laptops', href: '/category/laptops' },
     { name: 'Gaming', href: '/category/gaming' },
-    { name: 'TV & Audio', href: '/category/tv' },
     { name: 'Accessoires', href: '/category/accessoires' },
-    { name: 'Audio', href: '/category/audio' },
-    { name: 'Caméras', href: '/category/cameras' },
   ]
 
   return (
     <nav className={`fixed top-0 w-full z-50 transition-all duration-300 ${
       isScrolled
         ? 'bg-white/95 backdrop-blur-md shadow-lg'
-        : 'bg-white shadow-md'
+        : 'bg-white/90 backdrop-blur-sm shadow-md'
     }`}>
       <div className="container mx-auto px-4">
-        <div className="flex items-center justify-between py-4">
+        <div className="flex items-center justify-between py-3">
           {/* Logo */}
-          <Link href="/" className="text-2xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-            Tekalis
+          <Link href="/" className="flex items-center gap-2">
+            <div className="w-10 h-10 bg-gradient-to-br from-blue-600 to-cyan-500 rounded-xl flex items-center justify-center">
+              <span className="text-white font-bold text-xl">T</span>
+            </div>
+            <span className="text-2xl font-bold bg-gradient-to-r from-blue-600 to-cyan-500 bg-clip-text text-transparent">
+              Tekalis
+            </span>
           </Link>
 
           {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center gap-6">
+          <div className="hidden lg:flex items-center gap-8">
             <Link href="/" className="text-gray-700 hover:text-blue-600 transition font-medium">Accueil</Link>
             <div className="relative group">
               <button className="text-gray-700 hover:text-blue-600 transition font-medium flex items-center gap-1">
                 Catégories
               </button>
-              <div className="absolute top-full left-0 mt-2 w-48 bg-white rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
+              <div className="absolute top-full left-0 mt-2 w-56 bg-white rounded-xl shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all border border-gray-100">
                 {categories.map((cat) => (
                   <Link
                     key={cat.name}
                     href={cat.href}
-                    className="block px-4 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition"
+                    className="block px-4 py-3 text-gray-700 hover:bg-blue-50 hover:text-blue-600 transition first:rounded-t-xl last:rounded-b-xl"
                   >
                     {cat.name}
                   </Link>
                 ))}
               </div>
             </div>
-            <Link href="/products" className="text-gray-700 hover:text-blue-600 transition font-medium">Produits</Link>
+            <Link href="/products" className="text-gray-700 hover:text-blue-600 transition font-medium">Tous les produits</Link>
             <Link href="/contact" className="text-gray-700 hover:text-blue-600 transition font-medium">Contact</Link>
           </div>
 
           {/* Actions */}
-          <div className="flex items-center gap-4">
-            <button className="hidden md:flex items-center gap-2 text-gray-700 hover:text-blue-600 transition">
-              <Search size={20} />
-            </button>
-            <Link href="/wishlist" className="hidden md:flex items-center gap-2 text-gray-700 hover:text-red-500 transition">
-              <Heart size={20} />
-            </Link>
-            <Link href="/cart" className="relative flex items-center gap-2 text-gray-700 hover:text-blue-600 transition">
+          <div className="flex items-center gap-3">
+            <a
+              href="https://wa.me/221786346946"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hidden md:flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg transition font-medium text-sm"
+            >
+              <Phone size={16} />
+              WhatsApp
+            </a>
+            <Link href="/cart" className="relative flex items-center gap-2 bg-gray-100 hover:bg-gray-200 text-gray-700 px-4 py-2 rounded-lg transition">
               <ShoppingCart size={20} />
               {cartCount > 0 && (
-                <span className="absolute -top-2 -right-2 bg-blue-600 text-white text-xs w-5 h-5 rounded-full flex items-center justify-center">
+                <span className="absolute -top-1 -right-1 bg-blue-600 text-white text-xs w-5 h-5 rounded-full flex items-center justify-center font-bold">
                   {cartCount}
                 </span>
               )}
-            </Link>
-            <Link href="/login" className="hidden md:flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg transition font-medium">
-              <User size={18} />
-              Connexion
             </Link>
 
             {/* Mobile menu button */}
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="md:hidden text-gray-700"
+              className="lg:hidden text-gray-700 p-2 hover:bg-gray-100 rounded-lg transition"
             >
               {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
             </button>
@@ -101,33 +111,39 @@ export default function Navbar() {
 
       {/* Mobile Menu */}
       {mobileMenuOpen && (
-        <div className="md:hidden bg-white border-t">
-          <div className="container mx-auto px-4 py-4 space-y-3">
-            <Link href="/" className="block py-2 text-gray-700 hover:text-blue-600" onClick={() => setMobileMenuOpen(false)}>
+        <div className="lg:hidden bg-white border-t shadow-lg">
+          <div className="container mx-auto px-4 py-4 space-y-2">
+            <Link href="/" className="block py-3 px-4 text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded-lg transition" onClick={() => setMobileMenuOpen(false)}>
               Accueil
             </Link>
             <div className="py-2">
-              <p className="font-semibold text-gray-900 mb-2">Catégories</p>
+              <p className="font-semibold text-gray-900 mb-2 px-4">Catégories</p>
               {categories.map((cat) => (
                 <Link
                   key={cat.name}
                   href={cat.href}
-                  className="block py-2 pl-4 text-gray-700 hover:text-blue-600"
+                  className="block py-3 px-6 text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded-lg transition"
                   onClick={() => setMobileMenuOpen(false)}
                 >
                   {cat.name}
                 </Link>
               ))}
             </div>
-            <Link href="/products" className="block py-2 text-gray-700 hover:text-blue-600" onClick={() => setMobileMenuOpen(false)}>
+            <Link href="/products" className="block py-3 px-4 text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded-lg transition" onClick={() => setMobileMenuOpen(false)}>
               Tous les produits
             </Link>
-            <Link href="/contact" className="block py-2 text-gray-700 hover:text-blue-600" onClick={() => setMobileMenuOpen(false)}>
+            <Link href="/contact" className="block py-3 px-4 text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded-lg transition" onClick={() => setMobileMenuOpen(false)}>
               Contact
             </Link>
-            <Link href="/login" className="block py-2 text-blue-600 font-semibold" onClick={() => setMobileMenuOpen(false)}>
-              Connexion
-            </Link>
+            <a
+              href="https://wa.me/221786346946"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block py-3 px-4 bg-green-500 text-white text-center rounded-lg font-medium"
+              onClick={() => setMobileMenuOpen(false)}
+            >
+              WhatsApp
+            </a>
           </div>
         </div>
       )}
